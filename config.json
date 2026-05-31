@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "tokenpync",
+        "uuid": 16918825,
+        "checksum": "udzpdp"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
